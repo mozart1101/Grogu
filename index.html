@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Savings Tracker</title>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="fuggler-box">
+            <img src="grogu.png" alt="Fuggler" onerror="this.style.display='none'">
+        </div>
+
+        <h1>MY SAVINGS TRACKER</h1>
+        
+        <div class="header-inputs">
+            <div>Saving for: <input type="text" id="goal-name" placeholder="Emergency Fund"></div>
+            <div>Target Date: <input type="date" id="target-date"></div>
+        </div>
+
+        <div class="table-wrapper" id="savings-table"></div>
+
+        <div class="controls">
+            <input type="date" id="date-input">
+            <input type="number" id="amount-input" placeholder="Amount (PHP)">
+            <button onclick="addEntry()" class="add-btn">+ Add New Entry</button>
+        </div>
+
+        <h3 class="total-section">Total Amount Saved: <span id="total">₱0</span></h3>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
